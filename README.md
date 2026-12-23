@@ -54,3 +54,8 @@ diblokir kalau tidak memberi kode OTP sekarang juga."*
 ## License
 
 MIT
+
+Hosted webhook: https://sentinel-call.masta2524.workers.dev/voice (Cloudflare Worker, worker.js)
+Demo video: https://youtu.be/rotfUzsCPPU
+
+
