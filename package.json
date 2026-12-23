@@ -1,0 +1,19 @@
+{
+  "name": "sentinel-call",
+  "version": "0.1.0",
+  "description": "Sentinel Call - Twilio ConversationRelay scam-triage voice hotline (EN/ID)",
+  "main": "server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/agent.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
